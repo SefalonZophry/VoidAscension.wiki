@@ -10,4 +10,3 @@ After you have successfully acquired the Void Crystals from the ore do not assum
 
 ![Capsule Source](https://github.com/user-attachments/assets/93729ef8-3246-48b4-88e4-392fa7b647b8)
 
-
